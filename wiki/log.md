@@ -1272,3 +1272,10 @@
 - **Scanned:** `raw/` (excluding `raw/archive/`). No unprocessed sources; only the 3 PNG figures in `raw/assets/`.
 - **Created / Updated / Archived:** none
 - **Note:** this commit also carries the uncommitted 2026-12-04/05/06 entries.
+
+## 2026-12-07 (lint)
+- **Audited:** entire `wiki/` (48 pages plus index and log; index `Pages: 48` correct).
+- **Broken wikilinks:** none (backticked syntax examples excluded). **Missing from index:** none. **Orphans:** none. **Missing frontmatter:** none (`ingested:` flags on [[2026-05-harness-engineering-next-upgrade]] and [[2026-05-karpathy-llm-wiki-future]] are the known empty-`url:` regex artefact; field present).
+- **Flagged, not changed:** 16 of 16 entity pages stale (>90 days, cutoff 2026-09-08). Fix is `/ingest` or `/update` with new sources, not bumping dates. `raw/` inbox still empty.
+- **Flagged, not changed:** 3 source pages still carry month-only `date: 2026-04`: [[2026-04-designer-llm-wiki]], [[2026-04-karpathy-second-brain-explained]], [[kosuri-2026-llm-wiki-build]]. Exact day not guessed.
+- **Fixed:** nothing.
