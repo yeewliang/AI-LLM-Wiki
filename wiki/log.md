@@ -1458,3 +1458,7 @@
 - **Flagged, not changed:** 3 source pages still carry month-only `date: 2026-04`: [[2026-04-designer-llm-wiki]], [[2026-04-karpathy-second-brain-explained]], [[kosuri-2026-llm-wiki-build]]. Exact day not guessed.
 - **Flagged, not changed:** 2 source pages have a blank `url:` (optional field): [[2026-05-harness-engineering-next-upgrade]], [[2026-05-karpathy-llm-wiki-future]]. Archived originals do not record the URL.
 - **Fixed:** nothing.
+
+## 2026-12-24 (ingest)
+- **Scanned:** `raw/` (excluding `raw/archive/`). No unprocessed sources; only the 3 PNG figures in `raw/assets/`.
+- **Created / Updated / Archived:** none
