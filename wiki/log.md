@@ -1537,3 +1537,11 @@
 ## 2026-12-30 (ingest)
 - **Scanned:** `raw/` (excluding `raw/archive/`). No unprocessed sources; only the 3 PNG figures in `raw/assets/`.
 - **Created / Updated / Archived:** none
+
+## 2026-12-30 (lint)
+- **Audited:** entire `wiki/` (48 pages plus index and log; index `Pages: 48` correct).
+- **Broken wikilinks:** none (backticked syntax examples excluded). **Missing from index:** none. **Orphans:** none. **Missing frontmatter:** none.
+- **Fixed:** "vibe coding" coinage date corrected from 2026 to February 2025 in [[vibe-coding]] (2 places), [[andrej-karpathy]] (2 places) and `wiki/index.md`. Closes the item open since 2026-12-27. Karpathy's X post is dated 2025-02-02; confirmed by web search (https://www.wikiwand.com/en/articles/Vibe_coding, https://listserv.linguistlist.org/pipermail/ads-l/2025-March/166588.html). `updated:` on [[andrej-karpathy]] left at 2026-05-02: a one-date correction is not a refresh.
+- **Flagged, not changed:** 16 of 16 entity pages stale (>90 days, cutoff 2026-10-01; 200–242 days old). Fix is `/ingest` or `/update` with new sources, not bumping dates. `raw/` inbox still empty.
+- **Flagged, not changed:** 3 source pages still carry month-only `date: 2026-04`: [[2026-04-designer-llm-wiki]], [[2026-04-karpathy-second-brain-explained]], [[kosuri-2026-llm-wiki-build]]. Exact day not guessed.
+- **Flagged, not changed:** 2 source pages have a blank `url:` (optional field): [[2026-05-harness-engineering-next-upgrade]], [[2026-05-karpathy-llm-wiki-future]].

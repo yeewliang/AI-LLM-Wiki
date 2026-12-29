@@ -1,10 +1,10 @@
 # Wiki Index
 
-Last updated: 2026-06-22 | Pages: 48
+Last updated: 2026-12-30 | Pages: 48
 
 ## Concepts
 - [[llm-wiki-pattern]] — LLM-maintained persistent wiki; three-layer architecture (raw/wiki/schema), three operations (ingest/query/lint)
-- [[vibe-coding]] — Intent-driven LLM programming coined by Karpathy (Feb 2026); developer specifies behaviour, LLM generates code
+- [[vibe-coding]] — Intent-driven LLM programming coined by Karpathy (Feb 2025); developer specifies behaviour, LLM generates code
 - [[agentic-engineering]] — Multi-step agent execution at Levels 2–3 of the Shapiro framework; the configuration-driven evolution of vibe coding
 - [[harness-engineering]] — Discipline where the engineer's output is a constraint system, not code; six principles, three constraint tests; Prompt → Vibe → Harness progression
 - [[ralph-loop]] — Autonomous agent loop; clears context each iteration, reads PRD, does one task, commits, until done (snarktank/ralph)

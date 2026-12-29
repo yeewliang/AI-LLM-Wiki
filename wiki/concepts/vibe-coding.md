@@ -5,13 +5,13 @@ aliases: [vibe coding, intent-driven programming]
 tags: [llm, workflow, code-generation, agents]
 related: [[andrej-karpathy]], [[llm-wiki-pattern]], [[agentic-engineering]], [[five-levels-of-ai-engineering]], [[supervisory-engineering]], [[harness-engineering]], [[improving-vibe-coding]]
 created: 2026-05-02
-updated: 2026-06-21
+updated: 2026-12-30
 ---
 
 # Vibe Coding
 
 ## What it is
-A style of software development coined by [[andrej-karpathy]] in February 2026 in which the developer describes intent in natural language and an LLM generates the implementation. The developer's role shifts from writing code to specifying behaviour, reviewing output, and accepting or rejecting changes — "going with the vibe" rather than dictating exact syntax.
+A style of software development coined by [[andrej-karpathy]] in February 2025 in which the developer describes intent in natural language and an LLM generates the implementation. The developer's role shifts from writing code to specifying behaviour, reviewing output, and accepting or rejecting changes — "going with the vibe" rather than dictating exact syntax.
 
 ## How it works
 The developer states what they want in natural language (a feature, a bug fix, a refactor). The LLM — typically accessed through an AI-native editor like Cursor or an agent like Claude Code — generates the corresponding code changes across one or more files. The developer reviews diffs, accepts or requests revisions, and iterates. The feedback loop is: intent → LLM output → human review → next intent.
@@ -38,6 +38,6 @@ A parallel progression frames vibe coding as the stage before [[harness-engineer
 Beyond the programming-style framing, vibe coding now also refers to the *organisational phenomenon* of non-technical staff (product managers, designers, policy officers) shipping working software with AI assistance — extending Level 1 capability to people who would not previously have written code. This sits at the entry of the [[five-levels-of-ai-engineering]] progression and motivates the [[platform-as-trojan-horse]] response: extend governance and review to builders who have no engineering training.
 
 ## Key sources
-- [[andrej-karpathy]] — coined the term February 2026; described as a natural consequence of LLM capability reaching the threshold where intent specification is faster than implementation
+- [[andrej-karpathy]] — coined the term February 2025; described as a natural consequence of LLM capability reaching the threshold where intent specification is faster than implementation
 - [[2026-05-sausheong-vibe-to-agentic]] — Extends vibe coding to organisational and governance consequences; situates it as Level 1 in the [[five-levels-of-ai-engineering]] framework
 - [[improving-vibe-coding]] — Synthesis of mitigation strategies for the limitations above (complexity accretion, security review, novel problems)
